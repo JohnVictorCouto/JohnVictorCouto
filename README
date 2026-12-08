@@ -1,0 +1,133 @@
+<div align="center">
+
+# Hi, I'm John Victor Couto 👋
+
+### Software Developer | Java • C++ • Python • Verilog
+
+I build projects that connect **theory and practice** — from compilers and computer architecture to desktop applications, systems, and data analysis.
+
+[![GitHub](https://img.shields.io/badge/GitHub-JohnVictorCouto-181717?style=for-the-badge&logo=github)](https://github.com/JohnVictorCouto)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Student and developer, always learning and turning ideas into projects.
+- 🧠 I'm interested in **compilers, computer architecture, operating systems, algorithms, and machine learning**.
+- 🛠️ I enjoy exploring different layers of software development, from logic and data structures to user interfaces.
+- 🌱 This profile brings together academic projects, experiments, and practical applications.
+
+## 🧰 Technologies
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Verilog](https://img.shields.io/badge/Verilog-6A1B9A?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+</div>
+
+## ⭐ Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🖥️ <a href="https://github.com/JohnVictorCouto/32-Bit-Multi-Cycle-Emulator">32-Bit Multi-Cycle Emulator</a></h3>
+      <p>A 32-bit RISC-V multi-cycle CPU emulator in C++17, with support for RV32IM, bit-manipulation extensions, CSRs, traps, and interrupts.</p>
+      <p><strong>C++17 · RISC-V · Computer Architecture</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📁 <a href="https://github.com/JohnVictorCouto/MiniFS--Mini-Sistema-de-Arquivos">MiniFS</a></h3>
+      <p>A simulated hierarchical file system in C++17, featuring an interactive shell, binary persistence, and Unix-inspired commands.</p>
+      <p><strong>C++17 · Operating Systems · Persistence</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🕸️ <a href="https://github.com/JohnVictorCouto/Grafo-Studio">Grafo Studio</a></h3>
+      <p>An interactive desktop application for creating, manipulating, and step-by-step visualization of graph algorithms.</p>
+      <p><strong>Java · Graphs · Visualization</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ <a href="https://github.com/JohnVictorCouto/Compilador-Jaca-para-RISCV">Jaca Compiler for RISC-V</a></h3>
+      <p>A compiler built around an AST and the Visitor pattern, focused on generating code for the RISC-V architecture.</p>
+      <p><strong>Java · Compilers · RISC-V</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔤 <a href="https://github.com/JohnVictorCouto/Analisador-Lexico">Lexical and Syntax Analyzer</a></h3>
+      <p>A Jaca language analyzer built with Java and JFlex for token recognition and syntax validation.</p>
+      <p><strong>Java · JFlex · Programming Languages</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔄 <a href="https://github.com/JohnVictorCouto/MealySim">MealySim</a></h3>
+      <p>A Mealy machine simulator in Python that generates transition/output tables and state diagrams.</p>
+      <p><strong>Python · State Machines · Visualization</strong></p>
+    </td>
+  </tr>
+</table>
+
+## 📚 More Projects
+
+<details>
+  <summary><strong>Compilers, Languages, and Architecture</strong></summary>
+
+- [Jaca Compiler for MARIE](https://github.com/JohnVictorCouto/Compilador-Jaca-para-MARIE) — a compiler built with an AST and the Visitor pattern for the MARIE architecture.
+- [CUP — Constructor of Useful Parsers](https://github.com/JohnVictorCouto/CUP--Constructor-of-Useful-Parsers) — a Java interpreter using JFlex and CUP, with nested scopes and error messages.
+- [Programming Languages 1](https://github.com/JohnVictorCouto/Programming-Languages-1) — programming exercises covering object-oriented programming and good practices in Java.
+- [32-Bit Multi-Cycle CPU](https://github.com/JohnVictorCouto/32-Bit-Multi-Cycle-CPU) — a 32-bit RISC-V processor in Verilog, organized as a multi-cycle FSM.
+
+</details>
+
+<details>
+  <summary><strong>Applications, Systems, and Games</strong></summary>
+
+- [Conecta-Livros](https://github.com/JohnVictorCouto/Conecta-Livros) — a desktop app for managing book collections, school lists, and loans.
+- [Simple Shell Python](https://github.com/JohnVictorCouto/Simple-Shell-Python) — a simple Linux command interpreter for exploring operating system concepts.
+- [Globotech Web](https://github.com/JohnVictorCouto/Globotech-Web) — a web-based to-do list with authentication and task management.
+- [Palindrome Checker](https://github.com/JohnVictorCouto/Palindrome-Checker) — a web app for checking palindromes.
+- [Tic-Tac-Toe](https://github.com/JohnVictorCouto/Tic-Tac-Toe) — an interactive tic-tac-toe game built with JavaScript.
+- [Rock Paper Scissors](https://github.com/JohnVictorCouto/Rock-Paper-Scissors) — an adaptive rock-paper-scissors bot built with Python.
+
+</details>
+
+<details>
+  <summary><strong>Data and Machine Learning</strong></summary>
+
+- [Globotech](https://github.com/JohnVictorCouto/Globotech) — analysis of user engagement across multiple platforms.
+- [Cat and Dog Image Classifier](https://github.com/JohnVictorCouto/Cat-and-Dog-Image-Classifier) — image classification for cats and dogs.
+- [SMS Text Classifier](https://github.com/JohnVictorCouto/SMS-Text-Classifier) — SMS message classification for spam detection.
+- [Book Recommendation Engine using KNN](https://github.com/JohnVictorCouto/Book-Recommendation-Engine-using-KNN) — book recommendations using K-Nearest Neighbors.
+- [Linear Regression Health Costs Calculator](https://github.com/JohnVictorCouto/Linear-Regression-Health-Costs-Calculator) — health cost prediction using linear regression.
+- [Demographic Data Analyzer](https://github.com/JohnVictorCouto/Demographic-Data-Analyzer) — demographic data analysis with Python and Pandas.
+- [Medical Data Visualizer](https://github.com/JohnVictorCouto/medical-data-visualizer) — visual exploration of medical data.
+- [Sea Level Analysis](https://github.com/JohnVictorCouto/sea-level-analysis) — analysis of historical sea-level trends.
+- [Page View Time Series Visualizer](https://github.com/JohnVictorCouto/Page-View-Time-Series-Visualizer) — visualization of trends and seasonality in time series.
+- [Mean Variance Standard Deviation Calculator](https://github.com/JohnVictorCouto/Mean-Variance-Standard-Deviation-Calculator) — basic statistical calculations with Python.
+
+</details>
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=JohnVictorCouto&show_icons=true&theme=tokyonight&hide_border=true" alt="John Victor Couto's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohnVictorCouto&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages in public repositories" />
+
+</div>
+
+---
+
+<div align="center">
+
+💬 **Thanks for stopping by!** Explore the repositories and follow along for future projects.
+
+</div>
