@@ -9,7 +9,6 @@
 I explore how software and computer architecture come together, from **RISC-V processors and compilers** to machine learning, interactive tools, and practical applications.
 
 [![GitHub](https://img.shields.io/badge/GitHub-JohnVictorCouto-181717?style=for-the-badge&logo=github)](https://github.com/JohnVictorCouto)
-[![Português](https://img.shields.io/badge/README-Portugu%C3%AAs-009C3B?style=for-the-badge)](README.md)
 
 </div>
 
