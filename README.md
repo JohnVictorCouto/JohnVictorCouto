@@ -1,25 +1,28 @@
 <div align="center">
 
-# Olá, eu sou John Victor Couto 👋
+# Hi, I'm John Victor Couto 👋
 
-### Desenvolvedor de software | Java • C++ • Python • Verilog
+### Computer Engineering Student
 
-Construo projetos que conectam **teoria e prática** — de compiladores e arquitetura de computadores a aplicações desktop, sistemas e análise de dados.
+#### Embedded Systems • Machine Learning • Aerospace Computing & Development
+
+I explore how software and computer architecture come together, from **RISC-V processors and compilers** to machine learning, interactive tools, and practical applications.
 
 [![GitHub](https://img.shields.io/badge/GitHub-JohnVictorCouto-181717?style=for-the-badge&logo=github)](https://github.com/JohnVictorCouto)
+[![Português](https://img.shields.io/badge/README-Portugu%C3%AAs-009C3B?style=for-the-badge)](README.md)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 About Me
 
-- 🎓 Estudante e desenvolvedor, sempre aprendendo e transformando ideias em projetos.
-- 🧠 Tenho interesse em **compiladores, arquitetura de computadores, sistemas operacionais, algoritmos e machine learning**.
-- 🛠️ Gosto de explorar diferentes camadas do desenvolvimento: da lógica e estrutura de dados à interface com o usuário.
-- 🌱 Este perfil reúne projetos acadêmicos, experimentos e aplicações práticas.
+- 🎓 Computer Engineering student interested in **embedded systems, machine learning, and aerospace computing and development**.
+- 🧩 My projects span multiple layers: a RISC-V emulator and Verilog CPU, compilers, file systems, and interactive algorithm visualizations.
+- 🤖 I also explore machine learning through image classification, recommendation systems, and data analysis projects.
+- 🛠️ I work with Java, C++17, Python, JavaScript, and Verilog, applying each where it fits the project.
 
-## 🧰 Tecnologias
+## 🧰 Technologies
 
 <div align="center">
 
@@ -34,100 +37,95 @@ Construo projetos que conectam **teoria e prática** — de compiladores e arqui
 
 </div>
 
-## ⭐ Projetos em destaque
+## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🖥️ <a href="https://github.com/JohnVictorCouto/32-Bit-Multi-Cycle-Emulator">32-Bit Multi-Cycle Emulator</a></h3>
-      <p>Emulador multiciclo de uma CPU RISC-V de 32 bits em C++17, com suporte a RV32IM, extensões bit-manipulation, CSRs, traps e interrupções.</p>
-      <p><strong>C++17 · RISC-V · Arquitetura</strong></p>
+      <p>A 32-bit multi-cycle RISC-V emulator in C++17. It supports RV32IM, Zba/Zbb/Zbs bit-manipulation extensions, CSRs, traps, and interrupts.</p>
+      <p><strong>C++17 · RISC-V · Emulation · Architecture</strong></p>
     </td>
     <td width="50%" valign="top">
+      <h3>🔌 <a href="https://github.com/JohnVictorCouto/32-Bit-Multi-Cycle-CPU">32-Bit Multi-Cycle CPU</a></h3>
+      <p>A modular 32-bit RISC-V processor implementation in Verilog, structured around a multi-cycle finite-state machine.</p>
+      <p><strong>Verilog · Digital Design · RISC-V</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>📁 <a href="https://github.com/JohnVictorCouto/MiniFS--Mini-Sistema-de-Arquivos">MiniFS</a></h3>
-      <p>Sistema de arquivos hierárquico simulado em C++17, com shell interativo, persistência binária e comandos inspirados em Unix.</p>
-      <p><strong>C++17 · Sistemas Operacionais · Persistência</strong></p>
+      <p>A simulated hierarchical file system in C++17, with an interactive shell, binary persistence, and Unix-inspired commands.</p>
+      <p><strong>C++17 · Operating Systems · File Systems</strong></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ <a href="https://github.com/JohnVictorCouto/Compilador-Jaca-para-RISCV">Jaca Compiler for RISC-V</a></h3>
+      <p>A compiler for the Jaca language, structured around an AST and the Visitor pattern, with code generation for RISC-V.</p>
+      <p><strong>Java · Compilers · RISC-V</strong></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🕸️ <a href="https://github.com/JohnVictorCouto/Grafo-Studio">Grafo Studio</a></h3>
-      <p>Aplicação desktop interativa para criar, manipular e visualizar passo a passo algoritmos em grafos.</p>
-      <p><strong>Java · Grafos · Visualização</strong></p>
+      <p>An interactive desktop application for creating and manipulating graphs, with step-by-step algorithm visualization.</p>
+      <p><strong>Java · Graph Algorithms · Visualization</strong></p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ <a href="https://github.com/JohnVictorCouto/Compilador-Jaca-para-RISCV">Compilador Jaca para RISC-V</a></h3>
-      <p>Compilador estruturado com AST e padrão Visitor, com foco na geração de código para a arquitetura RISC-V.</p>
-      <p><strong>Java · Compiladores · RISC-V</strong></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔤 <a href="https://github.com/JohnVictorCouto/Analisador-Lexico">Analisador Léxico e Sintático</a></h3>
-      <p>Analisador para a linguagem Jaca, desenvolvido com Java e JFlex para reconhecimento de tokens e validação sintática.</p>
-      <p><strong>Java · JFlex · Linguagens</strong></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔄 <a href="https://github.com/JohnVictorCouto/MealySim">MealySim</a></h3>
-      <p>Simulador de máquinas de Mealy em Python que gera tabelas de transição/saída e diagramas de estados.</p>
-      <p><strong>Python · Máquinas de estados · Visualização</strong></p>
+      <h3>📚 <a href="https://github.com/JohnVictorCouto/Conecta-Livros">Conecta-Livros</a></h3>
+      <p>A desktop application for intelligent book collection management, combining physical inventory, school lists, and lending workflows.</p>
+      <p><strong>Java · Desktop Application · Collection Management</strong></p>
     </td>
   </tr>
 </table>
 
-## 📚 Mais projetos
+## 📚 More Projects
 
 <details>
-  <summary><strong>Compiladores, linguagens e arquitetura</strong></summary>
+  <summary><strong>Compilers, Languages, and Architecture</strong></summary>
 
-- [Compilador Jaca para MARIE](https://github.com/JohnVictorCouto/Compilador-Jaca-para-MARIE) — compilador com AST e padrão Visitor para a arquitetura MARIE.
-- [CUP — Constructor of Useful Parsers](https://github.com/JohnVictorCouto/CUP--Constructor-of-Useful-Parsers) — interpretador em Java com JFlex e CUP, escopos aninhados e mensagens de erro.
-- [Programming Languages 1](https://github.com/JohnVictorCouto/Programming-Languages-1) — exercícios de programação, orientação a objetos e boas práticas em Java.
-- [32-Bit Multi-Cycle CPU](https://github.com/JohnVictorCouto/32-Bit-Multi-Cycle-CPU) — processador RISC-V de 32 bits em Verilog, organizado como uma FSM multiciclo.
+- [Jaca Compiler for MARIE](https://github.com/JohnVictorCouto/Compilador-Jaca-para-MARIE) — a compiler built with an AST and the Visitor pattern for the MARIE architecture.
+- [CUP — Constructor of Useful Parsers](https://github.com/JohnVictorCouto/CUP--Constructor-of-Useful-Parsers) — a Java interpreter using JFlex and CUP, with nested scopes and error messages.
+- [Programming Languages 1](https://github.com/JohnVictorCouto/Programming-Languages-1) — programming exercises covering object-oriented programming and good practices in Java.
+- [Lexical and Syntax Analyzer](https://github.com/JohnVictorCouto/Analisador-Lexico) — a Jaca language analyzer built with Java and JFlex for token recognition and syntax validation.
 
 </details>
 
 <details>
-  <summary><strong>Aplicações, sistemas e jogos</strong></summary>
+  <summary><strong>Applications, Systems, and Games</strong></summary>
 
-- [Conecta-Livros](https://github.com/JohnVictorCouto/Conecta-Livros) — aplicativo desktop para gestão de acervo, listas escolares e empréstimos.
-- [Simple Shell Python](https://github.com/JohnVictorCouto/Simple-Shell-Python) — interpretador simples de comandos Linux para explorar conceitos de sistemas operacionais.
-- [Globotech Web](https://github.com/JohnVictorCouto/Globotech-Web) — lista de tarefas web com autenticação e gerenciamento de tarefas.
-- [Palindrome Checker](https://github.com/JohnVictorCouto/Palindrome-Checker) — aplicação web para verificar palíndromos.
-- [Tic-Tac-Toe](https://github.com/JohnVictorCouto/Tic-Tac-Toe) — jogo da velha interativo em JavaScript.
-- [Rock Paper Scissors](https://github.com/JohnVictorCouto/Rock-Paper-Scissors) — bot adaptativo de pedra, papel e tesoura em Python.
+- [MealySim](https://github.com/JohnVictorCouto/MealySim) — a Mealy machine simulator that generates transition/output tables and state diagrams.
+- [Simple Shell Python](https://github.com/JohnVictorCouto/Simple-Shell-Python) — a simple Linux command interpreter for exploring operating system concepts.
+- [Globotech Web](https://github.com/JohnVictorCouto/Globotech-Web) — a web-based to-do list with authentication and task management.
+- [Palindrome Checker](https://github.com/JohnVictorCouto/Palindrome-Checker) — a web app for checking palindromes.
+- [Tic-Tac-Toe](https://github.com/JohnVictorCouto/Tic-Tac-Toe) — an interactive tic-tac-toe game built with JavaScript.
+- [Rock Paper Scissors](https://github.com/JohnVictorCouto/Rock-Paper-Scissors) — an adaptive bot that analyzes opponent patterns to predict their next move.
 
 </details>
 
 <details>
-  <summary><strong>Dados e machine learning</strong></summary>
+  <summary><strong>Data and Machine Learning</strong></summary>
 
-- [Globotech](https://github.com/JohnVictorCouto/Globotech) — análise de engajamento de usuários em múltiplas plataformas.
-- [Cat and Dog Image Classifier](https://github.com/JohnVictorCouto/Cat-and-Dog-Image-Classifier) — classificação de imagens de gatos e cachorros.
-- [SMS Text Classifier](https://github.com/JohnVictorCouto/SMS-Text-Classifier) — classificação de mensagens SMS para identificação de spam.
-- [Book Recommendation Engine using KNN](https://github.com/JohnVictorCouto/Book-Recommendation-Engine-using-KNN) — recomendação de livros com K-Nearest Neighbors.
-- [Linear Regression Health Costs Calculator](https://github.com/JohnVictorCouto/Linear-Regression-Health-Costs-Calculator) — previsão de custos de saúde com regressão linear.
-- [Demographic Data Analyzer](https://github.com/JohnVictorCouto/Demographic-Data-Analyzer) — análise de dados demográficos com Python e Pandas.
-- [Medical Data Visualizer](https://github.com/JohnVictorCouto/medical-data-visualizer) — exploração visual de dados médicos.
-- [Sea Level Analysis](https://github.com/JohnVictorCouto/sea-level-analysis) — análise de tendências históricas do nível do mar.
-- [Page View Time Series Visualizer](https://github.com/JohnVictorCouto/Page-View-Time-Series-Visualizer) — visualização de tendências e sazonalidade em séries temporais.
-- [Mean Variance Standard Deviation Calculator](https://github.com/JohnVictorCouto/Mean-Variance-Standard-Deviation-Calculator) — cálculos estatísticos básicos com Python.
+- [Globotech](https://github.com/JohnVictorCouto/Globotech) — analysis of user engagement across multiple platforms.
+- [Cat and Dog Image Classifier](https://github.com/JohnVictorCouto/Cat-and-Dog-Image-Classifier) — image classification for cats and dogs.
+- [Book Recommendation Engine using KNN](https://github.com/JohnVictorCouto/Book-Recommendation-Engine-using-KNN) — book recommendations using K-Nearest Neighbors.
+- [SMS Text Classifier](https://github.com/JohnVictorCouto/SMS-Text-Classifier) — SMS message classification for spam detection.
+- [Linear Regression Health Costs Calculator](https://github.com/JohnVictorCouto/Linear-Regression-Health-Costs-Calculator) — health cost prediction using linear regression.
+- [Demographic Data Analyzer](https://github.com/JohnVictorCouto/Demographic-Data-Analyzer) — demographic data analysis with Python and Pandas.
+- [Medical Data Visualizer](https://github.com/JohnVictorCouto/medical-data-visualizer) — visual exploration of medical data.
+- [Sea Level Analysis](https://github.com/JohnVictorCouto/sea-level-analysis) — analysis of historical sea-level trends.
+- [Page View Time Series Visualizer](https://github.com/JohnVictorCouto/Page-View-Time-Series-Visualizer) — visualization of trends and seasonality in time series.
+- [Mean Variance Standard Deviation Calculator](https://github.com/JohnVictorCouto/Mean-Variance-Standard-Deviation-Calculator) — basic statistical calculations with Python.
 
 </details>
 
-## 📊 Atividade no GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=JohnVictorCouto&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub de John Victor Couto" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohnVictorCouto&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas nos repositórios públicos" />
-
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=JohnVictorCouto&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 </div>
 
 ---
 
 <div align="center">
 
-💬 **Obrigado pela visita!** Explore os repositórios e acompanhe os próximos projetos.
+💬 **Thanks for stopping by!** Explore the repositories and follow along for future projects.
 
 </div>
