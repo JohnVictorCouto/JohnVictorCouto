@@ -40,20 +40,7 @@ Modular implementation of a 32-bit RV32 RISC-V processor in Verilog HDL.
 - Designed for practical study of instruction pipelines, microarchitecture, and execution cycles.
 - Complemented by a multi-cycle emulator implemented in C++17.
 
-**Technologies:** `Verilog HDL` `RISC-V` `Microarchitecture` `FSM`
-
-### 32-Bit Multi-Cycle Emulator
-
-[Repository](https://github.com/JohnVictorCouto/32-Bit-Multi-Cycle-Emulator)
-
-Emulator of a 32-bit RISC-V CPU developed in C++17.
-
-- Support for the RV32IM instruction set.
-- Implementations of the Zba, Zbb, and Zbs bit-manipulation extensions.
-- Support for CSR registers, traps, and interrupts.
-- Multi-cycle model designed for instruction validation and architectural behavior analysis.
-
-**Technologies:** `C++17` `RISC-V` `Emulation` `Computer Architecture`
+**Technologies:** `Verilog HDL` `RISC-V` `Microarchitecture` `FSM` `C++17` `Emulation` `Computer Architecture`
 
 ### Jaca Language Compilers
 
