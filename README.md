@@ -98,17 +98,9 @@ Applications ............ Desktop, algorithm, web, and data projects
 
 </details>
 
-## 📈 GitHub Activity
-
+## 📈 Statistics
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=JohnVictorCouto&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohnVictorCouto&layout=compact&theme=tokyonight&hide_border=true" alt="Top programming languages"/>
-</div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=JohnVictorCouto&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-</div>
+![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=JohnVictorCouto&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0F2027,50:203A43,100:2C5364" width="100%" alt="Footer"/>
 </div>
