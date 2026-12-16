@@ -120,7 +120,7 @@ Interpreter for a simple language developed in Java with JFlex and CUP, includin
 - [Globotech Web](https://github.com/JohnVictorCouto/Globotech-Web) — web-based task application with authentication and complete data management.
 - [Programming Languages 1](https://github.com/JohnVictorCouto/Programming-Languages-1) — Java programming exercises covering control structures and object-oriented programming.
 
-## Data and Machine Learning
+### Data and Machine Learning
 
 - [Globotech](https://github.com/JohnVictorCouto/Globotech) — analysis of user engagement across digital platforms.
 - [Cat and Dog Image Classifier](https://github.com/JohnVictorCouto/Cat-and-Dog-Image-Classifier) — image classification using Machine Learning techniques.
