@@ -114,6 +114,7 @@ Interpreter for a simple language developed in Java with JFlex and CUP, includin
 
 ### Applications and Systems
 
+- [Mabuchi-Care](https://github.com/JohnVictorCouto/Mabuchi-Care) — interactive web prototype for demonstrative patient monitoring and 3D simulation of the Gyro Glove, featuring tremor visualization and a bilingual interface (English/Japanese).
 - [MealySim](https://github.com/JohnVictorCouto/MealySim) — simulator for Mealy machines with transition tables and state diagrams.
 - [Simple Shell Python](https://github.com/JohnVictorCouto/Simple-Shell-Python) — simple Unix command interpreter implemented in Python.
 - [Globotech Web](https://github.com/JohnVictorCouto/Globotech-Web) — web-based task application with authentication and complete data management.
@@ -125,12 +126,6 @@ Interpreter for a simple language developed in Java with JFlex and CUP, includin
 - [Cat and Dog Image Classifier](https://github.com/JohnVictorCouto/Cat-and-Dog-Image-Classifier) — image classification using Machine Learning techniques.
 - [Book Recommendation Engine using KNN](https://github.com/JohnVictorCouto/Book-Recommendation-Engine-using-KNN) — book recommendations based on similarity with K-Nearest Neighbors.
 - [SMS Text Classifier](https://github.com/JohnVictorCouto/SMS-Text-Classifier) — classification of SMS messages as spam.
-- [Linear Regression Health Costs Calculator](https://github.com/JohnVictorCouto/Linear-Regression-Health-Costs-Calculator) — medical cost prediction using linear regression.
-- [Demographic Data Analyzer](https://github.com/JohnVictorCouto/Demographic-Data-Analyzer) — 1994 Census analysis using Python and Pandas.
-- [Medical Data Visualizer](https://github.com/JohnVictorCouto/medical-data-visualizer) — medical data visualization.
-- [Sea Level Analysis](https://github.com/JohnVictorCouto/sea-level-analysis) — analysis of historical sea-level trends.
-- [Page View Time Series Visualizer](https://github.com/JohnVictorCouto/Page-View-Time-Series-Visualizer) — trend and seasonality analysis in time series.
-- [Mean Variance Standard Deviation Calculator](https://github.com/JohnVictorCouto/Mean-Variance-Standard-Deviation-Calculator) — calculation of basic statistical measures.
 
 ---
 
