@@ -3,7 +3,7 @@
 </div>
 
 [![GitHub](https://img.shields.io/badge/GitHub-JohnVictorCouto-181717?style=for-the-badge&logo=github)](https://github.com/JohnVictorCouto)
-[![Profile](https://img.shields.io/badge/Profile-Computer%20Engineering%20Student-2F80ED?style=for-the-badge)](https://github.com/JohnVictorCouto)
+[![Profile](https://img.shields.io/badge/Profile-Computer%20Engineering%20Student-2F80ED?style=for-the-badge)](https://www.linkedin.com/in/johnvcouto/)
 
 ## 👋 About
 
