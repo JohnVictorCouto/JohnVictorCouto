@@ -132,6 +132,6 @@ Interpreter for a simple language developed in Java with JFlex and CUP, includin
 ## 📈 Statistics
 <div align="center">
 
-![Top Languages](https://vercel.app))
+![Top Languages](https://vercel.app)
 
 </div>
