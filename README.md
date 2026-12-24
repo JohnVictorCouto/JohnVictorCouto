@@ -133,5 +133,5 @@ Interpreter for a simple language developed in Java with JFlex and CUP, includin
 ## 📈 Statistics
 <div align="center">
 
-[![JohnVictorCouto](https://gh-stats.com/api/JohnVictorCouto?widgets=focus%2Clanguages&hide=Lex%2CCMake%2CCSS%2CMakefile%2CSystemVerilog&grade.max_tags=1&languages.max_languages=10)](https://gh-stats.com)
+[![JohnVictorCouto](https://gh-stats.com/api/JohnVictorCouto)](https://gh-stats.com)
 </div>
