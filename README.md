@@ -126,7 +126,7 @@ Interpreter for a simple language developed in Java with JFlex and CUP, includin
 - [Cat and Dog Image Classifier](https://github.com/JohnVictorCouto/Cat-and-Dog-Image-Classifier) — image classification using Machine Learning techniques.
 - [Book Recommendation Engine using KNN](https://github.com/JohnVictorCouto/Book-Recommendation-Engine-using-KNN) — book recommendations based on similarity with K-Nearest Neighbors.
 - [SMS Text Classifier](https://github.com/JohnVictorCouto/SMS-Text-Classifier) — classification of SMS messages as spam.
-- [Spaceship Titanic Challenge]([https://github.com](https://github.com/JohnVictorCouto/Spaceship-Titanic-Challenge)) — machine learning pipeline to predict transported passengers on Titanic.
+- [Spaceship Titanic Challenge](https://github.com/JohnVictorCouto/Spaceship-Titanic-Challenge) — machine learning pipeline to predict transported passengers on Titanic.
 
 ---
 
