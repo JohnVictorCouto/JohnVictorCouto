@@ -7,12 +7,14 @@
 
 ## 👋 About
 
-Computer Engineering student building projects across hardware, systems, compilers, and applications. My work connects **software engineering with computer architecture**.
+Computer Engineering student focusing on **Embedded Systems**, **Machine Learning**, and **Aerospace Computing & Development**. My work connects software engineering, numerical modeling, and computer architecture across hardware and high-level applications.
 
 ```text
 RISC-V / Verilog ........ Processor and emulator development
 Compilers ............... Lexing, parsing, ASTs, and code generation
+Aerospace Computing ..... Flight simulation and numerical modeling
 Systems ................. File systems, shells, and simulators
+Machine Learning ........ Predictive modeling, NLP, and computer vision
 Applications ............ Desktop, algorithm, web, and data projects
 ```
 
@@ -97,6 +99,18 @@ Desktop application for intelligent management of literary collections.
 
 **Technologies:** `Java` `Desktop` `Data Management` `CRUD`
 
+### Aircraft Performance Calculator
+
+[Repository](https://github.com/JohnVictorCouto/Aircraft-Performance-Calculator)
+
+Aircraft performance calculator and flight simulator developed in R.
+
+- Atmospheric, aerodynamic, and engine modeling.
+- Calculation of range, endurance, center of gravity, and mission metrics.
+- Full flight profile simulation tracking fuel consumption.
+- Practical application of numerical modeling and aerospace engineering concepts.
+
+**Technologies:** `R` `Simulation` `Numerical Modeling` `Aerodynamics` `Data Analysis`
 ---
 
 ## Foundations and Related Applications
