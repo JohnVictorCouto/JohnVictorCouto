@@ -149,5 +149,5 @@ Interpreter for a simple language developed in Java with JFlex and CUP, includin
 ## 📈 Statistics
 <div align="center">
 
-[![JohnVictorCouto](https://gh-stats.com/api/JohnVictorCouto)](https://gh-stats.com)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=JohnVictorCouto&layout=compact&langs_count=9&theme=swift)](https://github-stats-extended.vercel.app/api/top-langs?username=JohnVictorCouto&layout=compact&langs_count=9&theme=swift)
 </div>
