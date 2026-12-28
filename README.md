@@ -1,6 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&text=John%20Victor%20Couto&fontAlign=50&fontAlignY=38&color=0:0F2027,50:203A43,100:2C5364&fontColor=FFFFFF&desc=Computer%20Engineering%20%7C%20Systems%20%7C%20Compilers&descAlign=50&descAlignY=58&descSize=20" width="100%" alt="John Victor Couto - Computer Engineering" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=John%20Victor%20Couto&fontAlign=50&fontAlignY=36&color=0:0B132B,50:1C2541,100:2C5364&fontColor=FFFFFF&fontSize=52&desc=Computer%20Engineering%20%7C%20Embedded%20Systems%20%7C%20Machine%20Learning%20%7C%20Aerospace%20Engineering&descAlign=50&descAlignY=57&descSize=18&animation=fadeIn" width="100%" alt="John Victor Couto - Computer & Aerospace Engineering" />
 </div>
+
 
 [![GitHub](https://img.shields.io/badge/GitHub-JohnVictorCouto-181717?style=for-the-badge&logo=github)](https://github.com/JohnVictorCouto)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/johnvcouto/)
