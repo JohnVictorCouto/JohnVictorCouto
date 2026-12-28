@@ -134,7 +134,6 @@ Interpreter for a simple language developed in Java with JFlex and CUP, includin
 - [Mabuchi-Care](https://github.com/JohnVictorCouto/Mabuchi-Care) — interactive web prototype for demonstrative patient monitoring and 3D simulation of the Gyro Glove, featuring tremor visualization and a bilingual interface (English/Japanese).
 - [MealySim](https://github.com/JohnVictorCouto/MealySim) — simulator for Mealy machines with transition tables and state diagrams.
 - [Simple Shell Python](https://github.com/JohnVictorCouto/Simple-Shell-Python) — simple Unix command interpreter implemented in Python.
-- [Globotech Web](https://github.com/JohnVictorCouto/Globotech-Web) — web-based task application with authentication and complete data management.
 - [Programming Languages 1](https://github.com/JohnVictorCouto/Programming-Languages-1) — Java programming exercises covering control structures and object-oriented programming.
 
 ### Data and Machine Learning
