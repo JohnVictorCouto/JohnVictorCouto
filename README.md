@@ -112,6 +112,7 @@ Aircraft performance calculator and flight simulator developed in R.
 - Practical application of numerical modeling and aerospace engineering concepts.
 
 **Technologies:** `R` `Simulation` `Numerical Modeling` `Aerodynamics` `Data Analysis`
+
 ---
 
 ## Foundations and Related Applications
