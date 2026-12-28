@@ -148,5 +148,5 @@ Interpreter for a simple language developed in Java with JFlex and CUP, includin
 
 ## 📈 Statistics
 <div align="center">
-[![JohnVictorCouto](https://gh-stats.com/api/JohnVictorCouto?theme=clean&widgets=languages%2Cfocus&hide=SystemVerilog%2CLex%2CMakefile%2CCMake%2CCSS&focus.max_categories=8&grade.max_tags=2&languages.max_languages=9)](https://gh-stats.com)
+[JohnVictorCouto](https://gh-stats.com/api/JohnVictorCouto?theme=clean&widgets=languages%2Cfocus&hide=SystemVerilog%2CLex%2CMakefile%2CCMake%2CCSS&focus.max_categories=8&grade.max_tags=2&languages.max_languages=9)](https://gh-stats.com)
 </div>
