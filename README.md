@@ -148,6 +148,5 @@ Interpreter for a simple language developed in Java with JFlex and CUP, includin
 
 ## 📈 Statistics
 <div align="center">
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=JohnVictorCouto&layout=compact&langs_count=9&theme=swift)](https://github-stats-extended.vercel.app/api/top-langs?username=JohnVictorCouto&layout=compact&langs_count=9&theme=swift)
+[![JohnVictorCouto](https://gh-stats.com/api/JohnVictorCouto?theme=clean&widgets=languages%2Cfocus&hide=SystemVerilog%2CLex%2CMakefile%2CCMake%2CCSS&focus.max_categories=8&grade.max_tags=2&languages.max_languages=9)](https://gh-stats.com)
 </div>
